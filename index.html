@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f4faf9" />
+    <title>光影实验 · 动画创作手记</title>
+    <link rel="icon" href="./src/dawn/mark.svg" />
+  </head>
+  <body>
+    <main id="stage" aria-label="光影实验 · 动画创作手记">
+      <div id="pages"></div>
+      <div id="cinema" hidden>
+        <video id="tide" preload="auto" playsinline disablepictureinpicture></video>
+        <div id="curtain"></div>
+        <div id="transport"></div>
+      </div>
+      <nav id="controls" aria-label="演示控制"></nav>
+      <div id="index" role="dialog" aria-label="演示目录" hidden></div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

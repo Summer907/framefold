@@ -1,0 +1,1065 @@
+/* The switch is part of the presentation controls in both editions. */
+#controls [data-action='theme'] {
+  display: flex;
+  width: auto;
+  gap: 10px;
+  margin-right: 10px;
+  font-size: 23px;
+  font-weight: 540;
+  align-items: center;
+}
+:root[data-theme='form'] {
+  --paper: #f3f5f7;
+  --ink: #0c1020;
+  --red: #1d38f6;
+  --blue: var(--red);
+  --lime: #d1f623;
+  --lilac: #b1a5ff;
+  --poppy: #ff5020;
+  --mute: #485167;
+  --line: #bbc2d0;
+  --ease: cubic-bezier(0.18, 0.78, 0.19, 1);
+}
+[data-theme='form'] .tools {
+  top: 39px;
+  right: 76px;
+  gap: 23px;
+}
+[data-theme='form'] .folio {
+  bottom: 37px;
+  left: 84px;
+}
+[data-theme='form'] .count {
+  border-color: var(--line);
+  font-size: 24px;
+}
+[data-theme='form'] .count span {
+  color: var(--mute);
+}
+[data-theme='form'] .steps i {
+  width: 25px;
+  height: 9px;
+  border-radius: 0;
+}
+[data-theme='form'] .arrows {
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  right: 84px;
+  bottom: 31px;
+  padding: 0;
+  gap: 5px;
+}
+[data-theme='form'] .arrows button {
+  border-radius: 0;
+  width: 81px;
+  height: 66px;
+  background: #dfe3ed;
+}
+[data-theme='form'] .arrows button:last-child {
+  background: var(--ink);
+  color: white;
+}
+[data-theme='form'] #controls .arrows button:hover:not(:disabled) {
+  background: var(--blue);
+}
+[data-theme='form'] #cinema {
+  background: var(--paper);
+}
+[data-theme='form'] .play-tools {
+  border-radius: 0;
+  background: var(--ink);
+}
+[data-theme='form'] #transport button:hover {
+  color: var(--lime);
+}
+[data-theme='form'] .chapter > button {
+  font-weight: 800;
+}
+[data-theme='form'] .chapter div button[aria-current] {
+  background: var(--lime);
+  color: var(--ink);
+}
+[data-theme='form'] .chapter div button {
+  padding-left: 12px;
+}
+[data-theme='form'] .chapter button span {
+  color: var(--mute);
+}
+[data-theme='form'] .index-title {
+  font-weight: 800;
+}
+.modular {
+  font-weight: 500;
+}
+.modular::after {
+  content: '';
+  position: absolute;
+  top: 952px;
+  left: 84px;
+  right: 84px;
+  height: 2px;
+  background: var(--ink);
+}
+.f-head {
+  position: absolute;
+  top: 0;
+  left: 84px;
+  right: 84px;
+  height: 130px;
+  display: flex;
+  align-items: center;
+  gap: 21px;
+  border-bottom: 2px solid;
+  font-size: 27px;
+  letter-spacing: -0.3px;
+}
+.f-head img {
+  width: 51px;
+  margin-right: 2px;
+}
+.f-head strong {
+  font-weight: 800;
+}
+.f-head i {
+  width: 8px;
+  height: 8px;
+  background: var(--blue);
+}
+.f-head span {
+  font-weight: 520;
+}
+.modular h1 {
+  font-weight: 850;
+  letter-spacing: -4px;
+  line-height: 1.16;
+  margin: 0 0 0 -5px;
+}
+.modular h2 {
+  font-weight: 820;
+  top: 166px;
+  left: 81px;
+  line-height: 1.28;
+  font-size: 69px;
+  letter-spacing: -1.8px;
+}
+.modular h3 {
+  font-weight: 720;
+  line-height: 1.4;
+  font-size: 35px;
+}
+.modular p {
+  font-weight: 480;
+  line-height: 1.6;
+  font-size: 29px;
+  color: inherit;
+}
+.modular .symbol {
+  width: 80px;
+  height: 80px;
+  flex: none;
+}
+.f-source,
+.f-keys {
+  position: absolute;
+  left: 84px;
+  bottom: 156px;
+  font-size: 23px;
+  color: var(--mute);
+  font-weight: 480;
+}
+.f-still {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+.modular.release {
+  background: transparent;
+}
+.modular[data-page='12'] .f-head,
+.modular[data-page='12']::after {
+  right: 1024px;
+}
+.type-art,
+.alt-year {
+  position: absolute;
+  inset: 169px 84px auto;
+  height: 543px;
+  display: flex;
+  justify-content: space-between;
+}
+.type-art svg {
+  height: 100%;
+  display: block;
+}
+.alt-year {
+  font-size: 680px;
+  line-height: 0.8;
+  color: var(--blue);
+  font-weight: 950;
+  letter-spacing: -50px;
+}
+.f-cover-bottom {
+  position: absolute;
+  left: 84px;
+  right: 84px;
+  bottom: 128px;
+  height: 232px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.f-cover-bottom h1 {
+  font-size: 111px;
+}
+.f-author {
+  text-align: right;
+}
+.f-author p {
+  font-size: 29px;
+}
+.f-author b {
+  font-weight: 780;
+}
+.f-author time {
+  display: block;
+  font-size: 34px;
+  font-weight: 710;
+  letter-spacing: 0.4px;
+  margin-top: 6px;
+  color: var(--blue);
+}
+.f-cover-bottom > p {
+  font-size: 34px;
+  font-weight: 620;
+}
+.f-launch {
+  position: absolute;
+  top: 193px;
+  left: 84px;
+  width: 812px;
+}
+.f-launch h3 {
+  color: var(--blue);
+}
+.f-launch h1 {
+  font-size: 107px;
+  line-height: 1.15;
+  margin: 31px 0 66px -5px;
+}
+.f-launch > div {
+  height: 91px;
+  border-top: 2px solid var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 66px;
+  font-size: 32px;
+  font-weight: 580;
+}
+.f-launch time {
+  font-family: var(--mono);
+  font-size: 30px;
+  color: var(--blue);
+}
+:is(
+  .f-score,
+  .f-trend,
+  .f-road,
+  .f-sequence,
+  .f-bench,
+  .f-reference,
+  .f-transfer,
+  .f-alarm,
+  .f-work,
+  .f-goals
+) {
+  position: absolute;
+  top: 305px;
+  left: 84px;
+  right: 84px;
+  height: 555px;
+  display: grid;
+  gap: 66px;
+}
+.f-slab {
+  padding: 39px 44px;
+  display: flex;
+  flex-direction: column;
+}
+.f-slab p {
+  margin-top: auto;
+  font-size: 30px;
+  font-weight: 530;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.f-slab.cobalt {
+  background: var(--blue);
+  color: white;
+}
+.f-slab.lime {
+  background: var(--lime);
+}
+.f-slab.lilac {
+  background: var(--lilac);
+}
+.f-stat b {
+  font-size: 169px;
+  line-height: 1.05;
+  letter-spacing: -9px;
+  font-weight: 740;
+  margin-left: -6px;
+}
+.f-stat span {
+  font-size: 43px;
+  font-weight: 700;
+  margin-left: 20px;
+}
+.f-stat h3 {
+  margin-top: 5px;
+  font-weight: 680;
+}
+.f-table th {
+  border-color: var(--ink);
+  border-width: 2px;
+  font-size: 26px;
+  font-weight: 600;
+}
+.f-table td {
+  font-weight: 530;
+  font-size: 32px;
+}
+.f-table td:first-child {
+  font-weight: 650;
+  font-size: 30px;
+}
+.f-table :is(th, td):last-child {
+  padding-right: 0;
+}
+.f-table tbody tr:last-child td {
+  border-color: var(--ink);
+  border-width: 2px;
+}
+.f-score {
+  grid-template-columns: 556px 1fr;
+}
+.f-dots {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+.f-dots i {
+  width: 47px;
+  height: 47px;
+  border-radius: 50%;
+  background: var(--lime);
+}
+.f-dots .fail {
+  background: transparent;
+  border: 5px solid white;
+}
+.f-score .f-stat span {
+  font-size: 64px;
+  letter-spacing: -3px;
+}
+.f-score .f-table td:nth-child(4),
+.f-work .f-table td:last-child {
+  font-weight: 800;
+  color: var(--blue);
+}
+.f-score .f-table td:last-child {
+  font-size: 25px;
+}
+.f-score .f-table .alert td:nth-last-child(-n + 2) {
+  color: #c32f07;
+  font-weight: 750;
+}
+.f-trend {
+  grid-template-columns: 1fr 512px;
+  gap: 66px;
+}
+.f-trend aside {
+  border-left: 2px solid var(--ink);
+  padding-left: 47px;
+}
+.f-trend .f-stat b {
+  color: var(--blue);
+  font-size: 136px;
+  letter-spacing: -7px;
+}
+.f-trend .f-stat span {
+  font-size: 33px;
+}
+.f-trend .f-stat h3 {
+  font-size: 30px;
+}
+.f-month {
+  margin-top: 39px;
+  border-top: 1.5px solid var(--line);
+  padding-top: 21px;
+}
+.f-month time {
+  font: 26px var(--mono);
+  color: var(--blue);
+  margin-right: 27px;
+}
+.f-month b {
+  font-size: 30px;
+  font-weight: 720;
+}
+.f-month p {
+  font-size: 26px;
+  margin-top: 9px;
+}
+.histogram {
+  position: absolute;
+  bottom: 59px;
+  left: 59px;
+  width: 1115px;
+  height: 410px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 2px solid var(--ink);
+}
+.histogram .grid-rule {
+  position: absolute;
+  width: 100%;
+  border-top: 1.5px solid #cdd4de;
+}
+.histogram .grid-rule span {
+  position: absolute;
+  right: calc(100% + 15px);
+  transform: translateY(-50%);
+  font-size: 23px;
+  font-weight: 540;
+  color: var(--mute);
+}
+.histogram .column {
+  position: relative;
+  width: 74px;
+  background: var(--lilac);
+}
+.histogram .hit {
+  background: var(--blue);
+}
+.histogram .column :is(span, b) {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 26px;
+  white-space: nowrap;
+}
+.histogram .column span {
+  top: calc(100% + 12px);
+  font-size: 24px;
+}
+.histogram .column b {
+  bottom: calc(100% + 5px);
+  background: var(--paper);
+  padding: 0 4px;
+  font-weight: 760;
+  z-index: 2;
+}
+.histogram .column b.inside {
+  bottom: auto;
+  top: 8px;
+  background: none;
+}
+.histogram .target {
+  height: 0;
+  border-top: 3px dashed var(--ink);
+  position: absolute;
+  width: 100%;
+  z-index: 1;
+}
+.histogram .target span {
+  position: absolute;
+  background: var(--ink);
+  color: white;
+  font-size: 25px;
+  bottom: 0;
+  padding: 6px 16px;
+}
+.f-road {
+  display: block;
+  height: 568px;
+}
+.f-roster {
+  display: grid;
+  grid-template-columns: 380px 1fr 312px;
+  align-items: center;
+  gap: 54px;
+  height: 84px;
+  border-bottom: 1.5px solid var(--line);
+  font-size: 31px;
+}
+.f-roster strong {
+  font-weight: 680;
+}
+.f-roster > span:last-child {
+  text-align: right;
+}
+.f-roster.head {
+  height: 64px;
+  font-size: 25px;
+  color: var(--mute);
+  border-color: var(--ink);
+}
+.f-roster.head > div {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  text-align: center;
+}
+.f-track {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  height: 100%;
+  align-items: center;
+  background: repeating-linear-gradient(90deg, var(--line) 0 1.5px, transparent 1.5px 25%);
+  border-right: 1.5px solid var(--line);
+}
+.f-track i {
+  display: block;
+  height: 40px;
+  background: var(--lilac);
+}
+.f-track i + i {
+  background: var(--blue);
+}
+.f-keys {
+  display: flex;
+  gap: 39px;
+  bottom: 146px;
+}
+.f-keys span {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+.f-keys span:before {
+  content: '';
+  height: 20px;
+  width: 43px;
+  background: var(--lilac);
+}
+.f-keys span + span:before {
+  background: var(--blue);
+}
+.f-sequence {
+  grid-template-columns: 1fr 524px;
+  gap: 62px;
+}
+.f-sort {
+  position: relative;
+  margin: 37px 0 0 125px;
+}
+.f-sort .f-lots {
+  display: flex;
+  align-items: center;
+}
+.f-sort b {
+  position: absolute;
+  left: -125px;
+  font-size: 30px;
+}
+.f-sort span {
+  font-size: 37px;
+  font-weight: 780;
+  height: 101px;
+  display: grid;
+  place-content: center;
+  text-align: center;
+}
+.f-sort small {
+  font-size: 23px;
+  font-weight: 530;
+}
+.f-sort svg {
+  height: 180px;
+  width: 100%;
+  display: block;
+  opacity: 0.58;
+}
+.f-axis {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 -33px 20px;
+  font: 23px var(--mono);
+  color: var(--mute);
+}
+.f-sequence .f-stat b {
+  font-size: 177px;
+}
+.f-sequence .f-stat h3 {
+  font-size: 32px;
+}
+.f-bench {
+  display: block;
+}
+.f-compare {
+  display: flex;
+  height: 444px;
+}
+.f-compare article {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.f-compare article + article {
+  border-left: 2px solid var(--line);
+}
+.f-bars {
+  position: relative;
+  display: flex;
+  align-items: end;
+  gap: 29px;
+  width: 422px;
+  justify-content: center;
+  height: 257px;
+  border-bottom: 2px solid var(--ink);
+  margin-bottom: 61px;
+}
+.f-bars > div {
+  height: var(--h);
+  background: var(--lilac);
+  width: 135px;
+  position: relative;
+}
+.f-bars > div + div {
+  background: var(--blue);
+  color: var(--blue);
+}
+.f-bars :is(span, p) {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+.f-bars span {
+  font-size: 41px;
+  font-weight: 790;
+  bottom: calc(100% + 6px);
+  letter-spacing: -1.4px;
+}
+.f-bars small {
+  font-size: 22px;
+  letter-spacing: -0.5px;
+  font-weight: 590;
+}
+.f-bars p {
+  top: calc(100% + 10px);
+  font-size: 25px;
+  font-weight: 640;
+}
+.f-bench .f-margin {
+  position: absolute;
+  bottom: 0;
+  height: 84px;
+  display: flex;
+  gap: 26px;
+  align-items: center;
+  width: 100%;
+  background: var(--lime);
+  font-weight: 610;
+  padding: 0 30px;
+  font-size: 29px;
+}
+.f-margin .symbol {
+  width: 43px;
+  height: 43px;
+}
+.f-reference {
+  grid-template-columns: 1fr 548px;
+  gap: 62px;
+}
+.f-reference section {
+  display: flex;
+  flex-direction: column;
+}
+.f-reference section > div {
+  padding: 30px 38px;
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  align-items: baseline;
+  gap: 18px;
+}
+.f-reference section span {
+  font-weight: 560;
+  font-size: 26px;
+}
+.f-question {
+  color: white;
+  background: var(--blue);
+  min-height: 126px;
+  align-content: center;
+}
+.f-question h3 {
+  font-size: 37px;
+}
+.f-answer {
+  flex: 1;
+  background: #e2e7ef;
+  align-content: center;
+}
+.f-answer p {
+  font-size: 37px;
+  font-weight: 590;
+  line-height: 1.65;
+}
+.f-reference section .f-quote {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+  background: var(--lilac);
+  font-size: 28px;
+  min-height: 116px;
+}
+.f-quote strong {
+  padding-left: 15px;
+  font-size: 31px;
+}
+.f-reference aside {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.f-reference aside > div + div {
+  border-top: 2px solid var(--ink);
+  padding-top: 20px;
+}
+.f-reference .f-stat b {
+  color: var(--blue);
+  font-size: 108px;
+  letter-spacing: -5px;
+}
+.f-reference .f-stat h3 {
+  font-size: 30px;
+}
+.f-reference aside p {
+  font-size: 25px;
+  color: var(--mute);
+  margin-top: 7px;
+}
+.f-transfer {
+  display: block;
+}
+.f-minutes {
+  display: flex;
+  gap: 24px;
+  height: 145px;
+  align-items: center;
+}
+.f-minutes > b {
+  font-size: 137px;
+  font-weight: 770;
+  letter-spacing: -7px;
+  line-height: 1;
+}
+.f-minutes .symbol {
+  width: 90px;
+  margin: 0 14px;
+}
+.f-minutes > b:last-of-type,
+.f-minutes span {
+  color: var(--blue);
+}
+.f-minutes span {
+  font-size: 44px;
+  font-weight: 660;
+  align-self: end;
+  margin-bottom: 11px;
+}
+.f-minutes > div {
+  margin-left: auto;
+  text-align: right;
+}
+.f-minutes h3 {
+  font-size: 32px;
+}
+.f-minutes p {
+  font-size: 27px;
+  color: var(--mute);
+  margin-top: 6px;
+}
+.f-belt {
+  display: flex;
+  margin-top: 47px;
+}
+.f-belt article {
+  flex: 1;
+  padding: 36px 36px 0;
+  height: 361px;
+}
+.f-belt h3 {
+  margin-top: 37px;
+  font-size: 38px;
+}
+.f-belt p {
+  margin-top: 9px;
+  font-size: 28px;
+  line-height: 1.5;
+}
+.f-belt article:first-child,
+.f-goals article:first-child {
+  background: var(--lilac);
+}
+.f-belt article:nth-child(2) {
+  background: var(--ink);
+  color: white;
+}
+.f-belt article:nth-child(3),
+.f-goals article:nth-child(2) {
+  background: var(--blue);
+  color: white;
+}
+.f-belt article:nth-child(4),
+.f-goals article:nth-child(3) {
+  background: var(--lime);
+}
+.f-alarm {
+  grid-template-columns: 1fr 620px;
+  height: 598px;
+}
+.f-alarm h3 {
+  margin: 7px 0 35px;
+}
+.f-alarm article {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 33px;
+  height: 123px;
+}
+.f-alarm time {
+  font-size: 64px;
+  font-weight: 735;
+  letter-spacing: -2px;
+  font-variant-numeric: tabular-nums;
+  width: 190px;
+}
+.f-alarm b {
+  font-size: 31px;
+  font-weight: 770;
+}
+.f-alarm article p {
+  font-size: 28px;
+  margin-left: 23px;
+}
+.f-alarm article i {
+  width: 31px;
+  height: 31px;
+  background: var(--blue);
+  border-radius: 50%;
+}
+.f-alarm article:last-child i {
+  background: var(--poppy);
+}
+.f-alarm article i:before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 237px;
+  width: 3px;
+  background: var(--ink);
+  z-index: -1;
+}
+.f-alarm article:first-of-type i:before {
+  top: 50%;
+}
+.f-alarm article:last-of-type i:before {
+  bottom: 50%;
+}
+.f-alarm .f-stat b {
+  font-size: 155px;
+}
+.f-alarm .f-stat h3 {
+  margin: 0;
+}
+.f-alarm aside p {
+  font-size: 29px;
+  margin: 28px 0 0;
+}
+.f-alarm aside p + p {
+  padding-top: 21px;
+  border-top: 2px solid;
+}
+.f-work {
+  grid-template-columns: 600px 1fr;
+  align-items: center;
+  gap: 96px;
+}
+.f-work .f-table {
+  height: 499px;
+}
+.f-work td i {
+  display: inline-block;
+  height: 31px;
+  width: 31px;
+  vertical-align: -4px;
+  margin-right: 24px;
+}
+.f-disc {
+  width: 536px;
+  height: 536px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  justify-self: center;
+}
+.f-disc > div {
+  background: var(--paper);
+  width: 341px;
+  height: 341px;
+  border-radius: 50%;
+  display: grid;
+  place-content: center;
+  text-align: center;
+}
+.f-disc b {
+  font-size: 92px;
+  font-weight: 770;
+  letter-spacing: -4px;
+  line-height: 1.2;
+}
+.f-disc span {
+  font-size: 28px;
+  font-weight: 650;
+}
+.f-goals {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  height: 594px;
+}
+.f-goals article {
+  position: relative;
+  padding: 45px;
+}
+.f-goals article > div:first-child {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.f-goals .symbol {
+  width: 54px;
+  height: 54px;
+}
+.f-goals .f-stat {
+  margin: 30px 0;
+}
+.f-goals .f-stat b {
+  font-size: 146px;
+}
+.f-goals .f-stat h3 {
+  font-size: 29px;
+}
+.f-goals p {
+  font-size: 29px;
+  line-height: 1.55;
+}
+.f-goals p,
+.f-belt p {
+  text-wrap: balance;
+}
+.f-goals footer {
+  position: absolute;
+  left: 45px;
+  right: 45px;
+  bottom: 33px;
+  padding-top: 21px;
+  border-top: 2px solid;
+  font-size: 28px;
+  font-weight: 680;
+}
+
+/* 2D print-like wipes and an alternating movement in the four glyphs. */
+.modular.enter :is(h2, .f-cover-bottom, .f-launch, .f-source, .f-keys) {
+  animation: form-in 0.62s var(--ease) both;
+}
+.modular.enter h1 {
+  animation: none;
+}
+.modular.enter .type-art svg {
+  animation: form-in 0.85s var(--ease) calc(var(--i) * 82ms) both;
+  --y: 75px;
+}
+.modular.enter .type-art svg:nth-child(even) {
+  --y: -75px;
+}
+.modular.enter .seed {
+  transform-origin: 200px 320px;
+  animation: form-grow 0.6s var(--ease) 0.51s both;
+}
+.modular.enter
+  :is(
+    .f-goals article,
+    .f-alarm article,
+    .f-belt article:not([data-step]),
+    .f-slab,
+    .f-reference section,
+    .f-table,
+    .f-roster:not(.head)
+  ) {
+  animation: form-wipe 0.64s var(--ease) calc(var(--i, 0) * 75ms) backwards;
+}
+.modular.enter :is(.column, .f-bars > div) {
+  animation: form-bar 0.65s var(--ease) calc(var(--i) * 42ms) both;
+}
+.modular.enter .f-dots i {
+  animation: form-grow 0.5s var(--ease) calc(0.23s + var(--i) * 0.06s) both;
+}
+.modular.enter .f-disc {
+  animation: form-disc 1s var(--ease) both;
+}
+.modular.enter[data-page='13'] :is(.f-head, .f-cover-bottom) {
+  animation: form-in 0.8s var(--ease) both;
+}
+.modular [data-step] {
+  transition:
+    opacity 0.38s,
+    clip-path 0.58s var(--ease);
+  clip-path: inset(0);
+}
+.modular [data-step].pending {
+  clip-path: inset(0 100% 0 0);
+  transform: none;
+}
+.modular .f-sort [data-step] {
+  clip-path: inset(0 0 0 -125px);
+}
+.modular .f-sort [data-step].pending {
+  clip-path: inset(0 0 100% -125px);
+}
+@keyframes form-in {
+  from {
+    opacity: 0;
+    transform: translateY(var(--y, 25px));
+  }
+}
+@keyframes form-wipe {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+@keyframes form-grow {
+  from {
+    transform: scale(0.1);
+  }
+}
+@keyframes form-disc {
+  from {
+    transform: rotate(-100deg) scale(0.75);
+    opacity: 0;
+  }
+}
+@keyframes form-bar {
+  from {
+    height: 0;
+  }
+}

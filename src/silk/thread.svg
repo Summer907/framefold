@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none">
+ <defs>
+  <linearGradient id="a">
+   <stop stop-color="#ec9463" stop-opacity="0"/>
+   <stop offset=".73" stop-color="#ffbb7b" stop-opacity=".27"/>
+   <stop offset="1" stop-color="#dc724b" stop-opacity=".04"/>
+  </linearGradient>
+  <path id="s" d="M975 1100Q1460 820 1670 920T2070 760" stroke="url(#a)" stroke-width="1.3"/>
+  <g id="b">
+   <use href="#s"/><use href="#s" transform="rotate(1 1610 898)"/>
+   <use href="#s" transform="rotate(2 1610 898)"/><use href="#s" transform="rotate(3 1610 898)"/>
+  </g>
+  <g id="c">
+   <use href="#b"/><use href="#b" transform="rotate(4 1610 898)"/>
+   <use href="#b" transform="rotate(8 1610 898)"/><use href="#b" transform="rotate(12 1610 898)"/>
+   <use href="#b" transform="rotate(16 1610 898)"/><use href="#b" transform="rotate(20 1610 898)"/>
+  </g>
+ </defs>
+ <use href="#c" transform="rotate(-14 1610 898) translate(0 60)" opacity=".56"/>
+ <use href="#c" transform="rotate(-9 1610 898) translate(136 81)" opacity=".38"/>
+</svg>

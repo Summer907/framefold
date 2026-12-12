@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <base href="/" />
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <script type="module">
+      import { makeOutlook, openingKey } from '/src/outlook.ts'
+      import { fold } from '/src/fold.ts'
+      const texture = await makeOutlook()
+      const paper = fold(texture)
+      window.signature = openingKey()
+      window.render = (t) => {
+        paper.draw(t)
+        return paper.element.toDataURL('image/png').split(',')[1]
+      }
+    </script>
+  </body>
+</html>

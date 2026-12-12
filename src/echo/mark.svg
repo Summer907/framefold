@@ -1,0 +1,1 @@
+<svg viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#c94227" stroke-width="3.7"><g id="petals"><ellipse cx="36" cy="36" rx="12" ry="33"/><ellipse cx="36" cy="36" rx="12" ry="33" transform="rotate(30 36 36)"/><ellipse cx="36" cy="36" rx="12" ry="33" transform="rotate(60 36 36)"/></g><use href="#petals" transform="rotate(90 36 36)"/></svg>
